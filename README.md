@@ -41,9 +41,10 @@ erDiagram
 
 Use any PostgreSQL database (for example a free one on neon.tech) and run the files in this order:
 
-1. `reset.sql` removes any old tables
-2. `setup.sql` creates the tables and inserts the data
-3. `queries.sql` has example queries to try
+1. `setup.sql` creates the tables and inserts the data
+2. `queries.sql` has example queries to try
+
+Run `setup.sql` on an empty database, and only once.
 
 ## Example query
 
